@@ -1,0 +1,192 @@
+[
+  {
+    "id": "538655e7-ac32-4e8f-b065-577ba7d2ddb9",
+    "user": "system",
+    "action": "Auto status: Active → Expiring Soon",
+    "module": "Contracts",
+    "recordId": "1de1b9e5-dd9f-4779-a7c1-219e76266db8",
+    "previousData": {
+      "status": "Active"
+    },
+    "updatedData": {
+      "status": "Expiring Soon"
+    },
+    "timestamp": "2026-12-12T14:29:10.283Z",
+    "createdAt": "2026-12-12T14:29:10.283Z",
+    "updatedAt": "2026-12-12T14:29:10.283Z"
+  },
+  {
+    "id": "9616adca-7914-449b-9bb3-cc586120495a",
+    "user": "Juned Shaikh",
+    "action": "Login",
+    "module": "Auth",
+    "recordId": "422dd8d5-56a4-41f0-83ed-30c048d7009c",
+    "previousData": null,
+    "updatedData": null,
+    "timestamp": "2026-12-12T14:29:44.691Z",
+    "createdAt": "2026-12-12T14:29:44.692Z",
+    "updatedAt": "2026-12-12T14:29:44.692Z"
+  },
+  {
+    "id": "4e3021f1-6cc0-4a6e-b260-051b8fbff7ec",
+    "user": "Juned Shaikh",
+    "action": "Updated Templates",
+    "module": "Templates",
+    "recordId": "3dcb616c-a211-4926-908e-53d74311892f",
+    "previousData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": false,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:29:10.122Z"
+    },
+    "updatedData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": true,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:07.366Z"
+    },
+    "timestamp": "2026-12-12T14:30:07.372Z",
+    "createdAt": "2026-12-12T14:30:07.373Z",
+    "updatedAt": "2026-12-12T14:30:07.373Z"
+  },
+  {
+    "id": "19a3fa38-ffbe-497b-950a-de0c70d005ad",
+    "user": "Juned Shaikh",
+    "action": "Updated Templates",
+    "module": "Templates",
+    "recordId": "3dcb616c-a211-4926-908e-53d74311892f",
+    "previousData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": true,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:07.366Z"
+    },
+    "updatedData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": false,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:08.464Z"
+    },
+    "timestamp": "2026-12-12T14:30:08.496Z",
+    "createdAt": "2026-12-12T14:30:08.497Z",
+    "updatedAt": "2026-12-12T14:30:08.497Z"
+  },
+  {
+    "id": "69a90e23-e381-4fc6-acb0-e8b1c64c4c2a",
+    "user": "Juned Shaikh",
+    "action": "Updated Templates",
+    "module": "Templates",
+    "recordId": "3dcb616c-a211-4926-908e-53d74311892f",
+    "previousData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": false,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:08.464Z"
+    },
+    "updatedData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": true,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:10.723Z"
+    },
+    "timestamp": "2026-12-12T14:30:10.725Z",
+    "createdAt": "2026-12-12T14:30:10.726Z",
+    "updatedAt": "2026-12-12T14:30:10.726Z"
+  },
+  {
+    "id": "041c85e4-a6f8-4640-8250-c656c2174cf8",
+    "user": "Juned Shaikh",
+    "action": "Updated Templates",
+    "module": "Templates",
+    "recordId": "3dcb616c-a211-4926-908e-53d74311892f",
+    "previousData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": true,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:10.723Z"
+    },
+    "updatedData": {
+      "id": "3dcb616c-a211-4926-908e-53d74311892f",
+      "name": "Commercial Lease",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "active": false,
+      "createdAt": "2026-12-12T14:29:10.122Z",
+      "updatedAt": "2026-12-12T14:30:11.434Z"
+    },
+    "timestamp": "2026-12-12T14:30:11.436Z",
+    "createdAt": "2026-12-12T14:30:11.437Z",
+    "updatedAt": "2026-12-12T14:30:11.437Z"
+  },
+  {
+    "id": "8d942600-fd36-44a2-9773-9a586c9a7ced",
+    "user": "Juned Shaikh",
+    "action": "Created Templates",
+    "module": "Templates",
+    "recordId": "eb3bf7c6-31d1-4195-ab99-5016ff55ed41",
+    "previousData": null,
+    "updatedData": {
+      "id": "eb3bf7c6-31d1-4195-ab99-5016ff55ed41",
+      "active": false,
+      "name": "Commercial Lease (copy)",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "createdAt": "2026-12-12T14:30:16.279Z",
+      "updatedAt": "2026-12-12T14:30:16.279Z"
+    },
+    "timestamp": "2026-12-12T14:30:16.281Z",
+    "createdAt": "2026-12-12T14:30:16.283Z",
+    "updatedAt": "2026-12-12T14:30:16.283Z"
+  },
+  {
+    "id": "bcd5b066-2590-4961-adba-4f31e474457e",
+    "user": "Juned Shaikh",
+    "action": "Deleted Templates",
+    "module": "Templates",
+    "recordId": "eb3bf7c6-31d1-4195-ab99-5016ff55ed41",
+    "previousData": {
+      "id": "eb3bf7c6-31d1-4195-ab99-5016ff55ed41",
+      "active": false,
+      "name": "Commercial Lease (copy)",
+      "category": "Lease Agreement",
+      "description": "Office premises",
+      "content": "Lease between {{first_party}} and {{second_party}}.",
+      "createdAt": "2026-12-12T14:30:16.279Z",
+      "updatedAt": "2026-12-12T14:30:16.279Z"
+    },
+    "updatedData": null,
+    "timestamp": "2026-12-12T14:30:19.632Z",
+    "createdAt": "2026-12-12T14:30:19.633Z",
+    "updatedAt": "2026-12-12T14:30:19.633Z"
+  }
+]

@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-[#e8eaf2] text-slate-800 antialiased; }
+.field { @apply h-10 rounded-xl border border-slate-200 bg-white px-3 text-sm outline-none transition focus:border-indigo-400 focus:ring-4 focus:ring-indigo-100; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+@media print { .no-print { display: none !important; } .app-frame, .app-frame > * { height: auto !important; overflow: visible !important; } }

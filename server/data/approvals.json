@@ -1,0 +1,30 @@
+[
+  {
+    "id": "c66ecf6d-947c-45cc-a6d5-e25612be5fb4",
+    "contractId": "aee02f78-5a0b-468a-8b0a-1f801e4f32bc",
+    "contractTitle": "Tessellate ERP Licence",
+    "approverId": "52b10609-cd4c-4389-8654-6344bf63292e",
+    "approver": "Vikram Rao",
+    "level": 1,
+    "mode": "sequential",
+    "status": "Pending",
+    "remarks": "",
+    "actionDate": null,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "9ab112f2-3308-4e26-ae0e-5da8e4d2aa5d",
+    "contractId": "aee02f78-5a0b-468a-8b0a-1f801e4f32bc",
+    "contractTitle": "Tessellate ERP Licence",
+    "approverId": "dee56a13-8355-458b-8c7a-3d3d52f18b20",
+    "approver": "Ayesha Khan",
+    "level": 2,
+    "mode": "sequential",
+    "status": "Pending",
+    "remarks": "",
+    "actionDate": null,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  }
+]

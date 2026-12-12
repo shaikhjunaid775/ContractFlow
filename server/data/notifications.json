@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bd01017f-a00e-4a57-b70a-70d3a86e0b5b",
+    "userId": "all",
+    "type": "Contract Expiring",
+    "message": "Orbis Office Lease expires soon.",
+    "link": "/renewals",
+    "read": false,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "919d9096-f714-485b-984f-570c17d125e9",
+    "userId": "52b10609-cd4c-4389-8654-6344bf63292e",
+    "type": "Approval pending",
+    "message": "Approval needed: Tessellate ERP Licence",
+    "link": "/approvals",
+    "read": false,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  }
+]

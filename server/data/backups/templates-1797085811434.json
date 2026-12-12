@@ -1,0 +1,32 @@
+[
+  {
+    "id": "b8aeed62-d8a9-4b9a-9f05-f5640c2ae32a",
+    "name": "Standard Mutual NDA",
+    "category": "NDA",
+    "description": "Two-way confidentiality",
+    "content": "This Agreement, {{contract_title}}, is made between {{first_party}} and {{second_party}} from {{start_date}} to {{end_date}}, governed by {{governing_law}}.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "de6992f8-0ae8-4b8a-a056-15bdaaf46f77",
+    "name": "Vendor Services Agreement",
+    "category": "Vendor Agreement",
+    "description": "Services and SLAs",
+    "content": "{{first_party}} engages {{second_party}} for {{contract_value}} under {{contract_title}}.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "3dcb616c-a211-4926-908e-53d74311892f",
+    "name": "Commercial Lease",
+    "category": "Lease Agreement",
+    "description": "Office premises",
+    "content": "Lease between {{first_party}} and {{second_party}}.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:30:10.723Z"
+  }
+]

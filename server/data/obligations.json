@@ -1,0 +1,44 @@
+[
+  {
+    "id": "889f0f00-79ce-41e1-9988-a69e904333ca",
+    "title": "Submit quarterly SLA report",
+    "contractId": "e3d7d5b7-c2a9-4559-b69a-78867e8dea60",
+    "contractTitle": "Brightline Cloud Hosting Services",
+    "responsible": "Rohan Mehta",
+    "department": "Procurement",
+    "dueDate": "2026-12-24",
+    "frequency": "Quarterly",
+    "priority": "Medium",
+    "status": "Pending",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "6b72a6b1-2626-4d85-a53b-db142f7f74b1",
+    "title": "Renew insurance certificate",
+    "contractId": "1de1b9e5-dd9f-4779-a7c1-219e76266db8",
+    "contractTitle": "Orbis Office Lease, Navi Mumbai",
+    "responsible": "Juned Shaikh",
+    "department": "Legal",
+    "dueDate": "2026-12-07",
+    "frequency": "Annual",
+    "priority": "High",
+    "status": "Pending",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "29221c28-b7a9-4547-a42d-a855daeaf347",
+    "title": "Pay first milestone",
+    "contractId": "aee02f78-5a0b-468a-8b0a-1f801e4f32bc",
+    "contractTitle": "Tessellate ERP Licence",
+    "responsible": "Vikram Rao",
+    "department": "Finance",
+    "dueDate": "2027-01-11",
+    "frequency": "One-time",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  }
+]

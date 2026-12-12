@@ -1,0 +1,68 @@
+[
+  {
+    "id": "422dd8d5-56a4-41f0-83ed-30c048d7009c",
+    "name": "Juned Shaikh",
+    "email": "admin@contractflow.local",
+    "role": "Super Admin",
+    "department": "Legal",
+    "passwordHash": "$2a$10$MnNh5hidm7KxzePhV8M8OOd3IpOW9y2nt0bJoXhabWylFaUn/CHc.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "dee56a13-8355-458b-8c7a-3d3d52f18b20",
+    "name": "Ayesha Khan",
+    "email": "legal@contractflow.local",
+    "role": "Legal Manager",
+    "department": "Legal",
+    "passwordHash": "$2a$10$MnNh5hidm7KxzePhV8M8OOd3IpOW9y2nt0bJoXhabWylFaUn/CHc.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "d04e5409-1326-4f0b-86b8-566a569e77e3",
+    "name": "Rohan Mehta",
+    "email": "contracts@contractflow.local",
+    "role": "Contract Manager",
+    "department": "Procurement",
+    "passwordHash": "$2a$10$MnNh5hidm7KxzePhV8M8OOd3IpOW9y2nt0bJoXhabWylFaUn/CHc.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "d57e39fd-2f3e-4206-b12d-803e6af7744c",
+    "name": "Priya Nair",
+    "email": "dept@contractflow.local",
+    "role": "Department Manager",
+    "department": "Sales",
+    "passwordHash": "$2a$10$MnNh5hidm7KxzePhV8M8OOd3IpOW9y2nt0bJoXhabWylFaUn/CHc.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "52b10609-cd4c-4389-8654-6344bf63292e",
+    "name": "Vikram Rao",
+    "email": "approver@contractflow.local",
+    "role": "Approver",
+    "department": "Finance",
+    "passwordHash": "$2a$10$MnNh5hidm7KxzePhV8M8OOd3IpOW9y2nt0bJoXhabWylFaUn/CHc.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "a0448b69-a6e6-441a-8f26-f45907b6d1a2",
+    "name": "Sara Dsouza",
+    "email": "employee@contractflow.local",
+    "role": "Employee",
+    "department": "Operations",
+    "passwordHash": "$2a$10$MnNh5hidm7KxzePhV8M8OOd3IpOW9y2nt0bJoXhabWylFaUn/CHc.",
+    "active": true,
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  }
+]

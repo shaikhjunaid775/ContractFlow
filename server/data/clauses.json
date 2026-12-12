@@ -1,0 +1,50 @@
+[
+  {
+    "id": "23cef78e-a938-4f8f-b14c-0e10d0055ed0",
+    "name": "Mutual Confidentiality",
+    "category": "Confidentiality",
+    "content": "Each party shall keep the other’s Confidential Information secret for five years.",
+    "riskLevel": "Low",
+    "version": 2,
+    "status": "Active",
+    "createdBy": "Ayesha Khan",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "4d5fcaa9-907b-470b-8f3a-71e2c6fc0525",
+    "name": "Termination for Convenience",
+    "category": "Termination",
+    "content": "Either party may terminate on 60 days written notice.",
+    "riskLevel": "Medium",
+    "version": 1,
+    "status": "Active",
+    "createdBy": "Ayesha Khan",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "c23a3997-0b6c-4c48-8c60-fa3142c2b2f2",
+    "name": "Limitation of Liability",
+    "category": "Liability",
+    "content": "Liability is capped at fees paid in the preceding twelve months.",
+    "riskLevel": "High",
+    "version": 3,
+    "status": "Active",
+    "createdBy": "Ayesha Khan",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  },
+  {
+    "id": "2c3e8610-5175-40e5-8da5-b2b69105c07d",
+    "name": "DPDP Data Protection",
+    "category": "Data Protection",
+    "content": "Processor acts only on documented instructions and notifies breaches within 72 hours.",
+    "riskLevel": "Medium",
+    "version": 1,
+    "status": "Active",
+    "createdBy": "Ayesha Khan",
+    "createdAt": "2026-12-12T14:29:10.122Z",
+    "updatedAt": "2026-12-12T14:29:10.122Z"
+  }
+]

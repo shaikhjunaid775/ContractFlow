@@ -5,7 +5,7 @@
 
 [[redirects]]
   from = "/api/*"
-  to = "https://contractflow-api.onrender.com/api/:splat"
+  to = "https://contractflow-y3xe.onrender.com/api/"
   status = 200
   force = true
 
